@@ -27,5 +27,5 @@ Power BI dashboard with 5 pages analyzing AUM, fund transfers, client classifica
 ## Documentation
 
 For detailed documentation, see:
-- **Part A**: `partA/PartA_SQL_Modeling_Documentation.md` - Complete SQL logic, data cleaning methodology, and query explanations
-- **Part B**: `partB/PartB_BI_Documentation.md` - Dashboard structure, DAX measures, and data cleaning process
+- **Part A**: [PartA_SQL_Modeling_Documentation.md](partA/PartA_SQL_Modeling_Documentation.md) - Complete SQL logic, data cleaning methodology, and query explanations
+- **Part B**: [PartB_BI_Documentation.md](partB/PartB_BI_Documentation.md) - Dashboard structure, DAX measures, and data cleaning process
