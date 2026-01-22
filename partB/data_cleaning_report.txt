@@ -1,0 +1,72 @@
+============================================================
+Data Cleaning Report
+Generated: 2026-01-21 15:58:10
+============================================================
+
+Starting data cleaning process...
+Input directory: C:\Users\andyz\Desktop\Andy\Jobs\Interviews\Canada life assurance company_Data Analyst\case study\canadalifedataanalystcasestudy - andy\partB\data
+Output directory: C:\Users\andyz\Desktop\Andy\Jobs\Interviews\Canada life assurance company_Data Analyst\case study\canadalifedataanalystcasestudy - andy\partB\data_cleaned
+
+1. Cleaning: AUM by age & asset class.csv
+------------------------------------------------------------
+   Original rows: 235
+   Cleaned column names: ['Year', 'PLAN_PRODUCT_TYPE', 'PLAN_MEMBER_AGE_BAND', 'ASSET_CLASS', 'AUM']
+   Converted AUM to numeric
+   AUM range: $846.38 - $6,042,250,349.92
+   Year range: 2018 - 2020
+   [OK] Saved cleaned file: AUM_by_age_asset_class_cleaned.csv
+   Final rows: 235
+
+2. Cleaning: Fund to fund transfers.csv
+------------------------------------------------------------
+   Original rows: 5937
+   Handled NaN values in From Amount and To Amount
+   From Amount: 76,434,998.32 total
+   To Amount: 76,435,005.82 total
+   Created Transfer_Direction column
+   Transfer directions: {'In': 3009, 'Out': 2928}
+   Normalized Fund code (uppercase, trimmed)
+   Unique funds: 121
+   [OK] Saved cleaned file: Fund_to_fund_transfers_cleaned.csv
+   Final rows: 5937
+
+3. Cleaning: GRS client classification.csv
+------------------------------------------------------------
+   Original rows: 9785
+   Renamed columns: {'  2020 Cashflow ($) ': 'Cashflow_2020', ' Dec 31/20 Assets ': 'Assets_Dec_2020'}
+   Cleaned column names
+   Cleaned Cashflow_2020: range $-4,049.88 - $4,719,736,942.05
+   Cleaned Assets_Dec_2020: range $0.00 - $54,853,921,796.84
+   Converted Dec 31/20 Members to integer
+   Converted Unique lives @ Dec 31/20 to integer
+   [OK] Saved cleaned file: GRS_client_classification_cleaned.csv
+   Final rows: 9785
+   Unique policies: 9784
+   Unique offices: 17
+
+4. Cleaning: Income plan members.csv
+------------------------------------------------------------
+   Original rows: 17312
+   Parsed FIRST_PAYMENT_DT to datetime
+   Date range: 2016-01-15 00:00:00 to 2022-12-27 00:00:00
+   Null dates: 0
+   Converted AGE to integer
+   Age range: 25 - 99
+   Average age: 72.2
+   Created AGE_BAND column
+   Age band distribution: {'65+': 14825, '50-65': 2458, '40-50': 19, '30-40': 9, '20-30': 1}
+   [OK] Saved cleaned file: Income_plan_members_cleaned.csv
+   Final rows: 17312
+   Unique provinces: 13
+   Unique plans: 15
+
+============================================================
+CLEANING SUMMARY
+============================================================
+[OK] AUM file: 235 rows
+[OK] Fund transfers file: 5937 rows
+[OK] GRS file: 9785 rows
+[OK] Income members file: 17312 rows
+
+All files cleaned successfully!
+Cleaned files saved to: C:\Users\andyz\Desktop\Andy\Jobs\Interviews\Canada life assurance company_Data Analyst\case study\canadalifedataanalystcasestudy - andy\partB\data_cleaned
